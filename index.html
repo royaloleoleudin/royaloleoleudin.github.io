@@ -242,6 +242,69 @@ nav.scrolled .brand img.br-pf{width:38px;height:38px}
 .foot-brand b{color:#fff;font-family:'Montserrat';font-size:1.15rem;display:block}
 .foot-brand small{font-size:.78rem;opacity:.85}
 
+/* SERVICE CARDS */
+button.card{font:inherit;text-align:left;color:inherit;cursor:pointer;width:100%;display:flex;flex-direction:column}
+button.card p{flex:1}
+.svc-go{margin-top:14px;font-size:.85rem;font-weight:700;color:var(--red);display:inline-flex;gap:6px;transition:.25s}
+.svc:hover .svc-go{gap:12px}
+.svc:focus-visible,.tk-btn:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+button.tk-btn{border:none;cursor:pointer;font-family:inherit}
+/* AGENT */
+.agent{background:#fff}
+.ag{background:var(--bg);border-radius:var(--r);padding:26px;border:1px solid rgba(14,66,221,.08);display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.ag-top{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.ag-top>span{font-size:2rem;width:58px;height:58px;border-radius:16px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 16px rgba(14,66,221,.12);flex-shrink:0}
+.ag-top small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:700}
+.ag-top h3{color:var(--navy);font-size:1.2rem}
+.ag-price{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.ag-price div{background:var(--blue);color:#fff;border-radius:14px;padding:10px 14px;flex:1;min-width:130px}
+.ag-price b{display:block;font-family:'Montserrat';font-weight:800;font-size:1.2rem}
+.ag-price span{font-size:.76rem;opacity:.9}
+.ag ul{list-style:none;margin:0 0 16px;flex:1}
+.ag li{padding:6px 0 6px 24px;position:relative;font-size:.9rem;color:var(--muted)}
+.ag li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:800}
+.ag li b{color:var(--navy)}
+.ag-q{font-size:.85rem;font-style:italic;color:var(--muted);margin:-6px 0 16px}
+.ag-sub{font-size:.88rem;font-weight:600;color:var(--navy);margin:4px 0 4px}
+.ag .btn{justify-content:center;font-size:.92rem;padding:13px 18px}
+.fee{display:grid;gap:8px;margin-bottom:12px}
+.fee div{display:flex;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:8px 12px}
+.fee b{font-family:'Montserrat';font-weight:900;font-size:1.3rem;color:var(--red);min-width:52px}
+.fee span{font-size:.82rem;color:var(--muted);line-height:1.35}
+.ket{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;margin-top:34px;background:linear-gradient(135deg,var(--navy),var(--blue-d));color:#fff;border-radius:24px;padding:32px}
+.ket h3{margin-bottom:14px;font-size:1.2rem}
+.ket ul{list-style:none}
+.ket li{padding:7px 0 7px 26px;position:relative;font-size:.92rem;border-bottom:1px dashed rgba(255,255,255,.18)}
+.ket li::before{content:"•";position:absolute;left:8px;color:#FF8A8D;font-weight:900}
+.bank{background:#fff;color:var(--navy);border-radius:18px;padding:20px;margin-bottom:14px;text-align:center}
+.bank small{display:block;font-weight:700;color:var(--blue);letter-spacing:.1em}
+.bank b{display:block;font-family:'Montserrat';font-size:1.7rem;font-weight:900;letter-spacing:.06em;margin:4px 0;overflow-wrap:anywhere}
+.bank span{font-size:.88rem;color:var(--muted);display:block;margin-bottom:12px}
+.copy{background:var(--red);color:#fff;border:none;border-radius:50px;padding:9px 18px;font-family:inherit;font-weight:600;cursor:pointer}
+.ket-r p{font-size:.88rem;opacity:.92}
+/* FORM CARD + MODAL */
+.form-card{background:#fff;padding:34px;border-radius:24px;box-shadow:0 24px 60px rgba(14,66,221,.16);border-top:6px solid var(--blue)}
+.form-card h3{font-size:1.45rem;color:var(--navy)}
+.fc-sub{color:var(--muted);font-size:.88rem;margin-bottom:18px}
+.rf-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.rf-f{grid-column:1/-1;min-width:0}.rf-f.half{grid-column:auto}
+.rf .btn{width:100%;justify-content:center;margin-top:4px}
+.mdl{position:fixed;inset:0;z-index:150;background:rgba(4,12,40,.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:.3s}
+.mdl.open{opacity:1;visibility:visible}
+.mdl-box{background:#fff;border-radius:24px;width:min(620px,100%);max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);display:flex;flex-direction:column;overflow:hidden;transform:translateY(30px) scale(.97);transition:.35s cubic-bezier(.2,.8,.2,1);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.mdl.open .mdl-box{transform:none}
+.mdl-head{display:flex;align-items:center;gap:14px;padding:18px 22px;background:linear-gradient(135deg,var(--blue),var(--blue-d));color:#fff;flex-shrink:0}
+.mdl-head>span{font-size:1.8rem;width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center;flex-shrink:0}
+.mdl-head small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.mdl-head h3{font-size:1.15rem;line-height:1.25}
+.mdl-head>div{flex:1;min-width:0}
+.mdl-x{background:rgba(255,255,255,.18);border:none;color:#fff;width:40px;height:40px;border-radius:50%;font-size:1.1rem;cursor:pointer;flex-shrink:0}
+.mdl-body{padding:20px 22px calc(22px + env(safe-area-inset-bottom));overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.mdl-info{background:var(--blue-l);color:var(--navy);border-left:4px solid var(--red);border-radius:10px;padding:12px 14px;font-size:.88rem;margin-bottom:18px}
+
+form.rf{background:none;padding:0;box-shadow:none;border:none;border-radius:0}
+form.rf::before{display:none}
+
 /* MENU BOX */
 .menu-box{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 6px}
 .menu-box>div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:16px 18px;text-align:left}
@@ -337,6 +400,7 @@ section{overflow-x:hidden;overflow-x:clip}
   .menu{gap:20px}
 }
 @media(max-width:980px){
+  .ket{grid-template-columns:1fr}
   .gallery{grid-template-columns:1fr 1fr}
   .rv.left,.rv.right{transform:translateY(50px)}
   .g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}
@@ -366,6 +430,15 @@ section{overflow-x:hidden;overflow-x:clip}
   .head{margin-bottom:38px}
 }
 @media(max-width:600px){
+  #layanan .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .svc{padding:16px 14px}.svc .ic{width:44px;height:44px;font-size:1.2rem;border-radius:12px;margin-bottom:10px}
+  .svc h3{font-size:.92rem}.svc p{font-size:.78rem;line-height:1.45}.svc-go{font-size:.74rem;margin-top:10px}
+  .mdl{padding:0;align-items:flex-end}
+  .mdl-box{border-radius:22px 22px 0 0;max-height:94vh;max-height:94dvh;width:100%}
+  .rf-grid{grid-template-columns:1fr 1fr;gap:0 10px}
+  .form-card{padding:24px 18px}
+  .ket{padding:24px 18px}
+  .bank b{font-size:1.4rem}
   .brand small{font-size:.6rem}
   .brand b{font-size:.95rem}
   .gallery{grid-template-columns:1fr 1fr;gap:10px}.g-item{border-radius:12px}
@@ -418,6 +491,8 @@ section{overflow-x:hidden;overflow-x:clip}
   .totop{width:40px;height:40px;right:calc(26px + env(safe-area-inset-right));bottom:calc(84px + env(safe-area-inset-bottom))}
 }
 @media(max-width:360px){
+  #layanan .grid{grid-template-columns:1fr}
+  .rf-grid{grid-template-columns:1fr}
   .brand small{display:none}
   .mini.g2{grid-template-columns:1fr}
   .chip.c3{display:none}
@@ -530,19 +605,22 @@ section{overflow-x:hidden;overflow-x:clip}
   <div class="wrap">
     <div class="head center rv up">
       <span class="eyebrow">Layanan Saya</span>
-      <h2 class="title">Semua Kebutuhan Wisata, <em>Satu Kontak</em></h2>
-      <p class="lead">Silakan reservasi lewat form atau langsung chat WhatsApp saya. Saya bantu atur dari kedatangan sampai pulang.</p>
+      <h2 class="title">Klik Layanan, <em>Isi Form, Kirim ke WA</em></h2>
+      <p class="lead">Pilih layanan yang dibutuhkan, isi formnya, lalu pesan reservasi otomatis tersusun rapi di WhatsApp saya.</p>
     </div>
     <div class="grid g3">
-      <div class="card tilt rv up"><div class="ic">🍽️</div><h3>Reservasi Makan Royal Resto 360°</h3><p>Buffet/prasmanan & à la carte untuk rombongan hingga 500 pax dengan view Kota Batu.</p></div>
-      <div class="card tilt rv up"><div class="ic">🛍️</div><h3>Kunjungan Royal Ole-Ole</h3><p>Belanja oleh-oleh khas Batu & Malang di pusat wisata oleh-oleh modern.</p></div>
-      <div class="card tilt rv up"><div class="ic">🎹</div><h3>Reservasi Electone</h3><p>Hiburan electone untuk acara rombongan, gathering, dan perayaan.</p></div>
-      <div class="card tilt rv up"><div class="ic">🎟️</div><h3>Reservasi Tiket Wisata</h3><p>Jatim Park 1 & 2, Museum Angkut, BNS, Selecta, petik apel, dan lainnya.</p></div>
-      <div class="card tilt rv up"><div class="ic">🚙</div><h3>Reservasi Jeep</h3><p>Jeep wisata Batu dan Jip Bromo via Tumpang, Malang.</p></div>
-      <div class="card tilt rv up"><div class="ic">🚐</div><h3>Reservasi VW</h3><p>Tur keliling Kota Batu dengan VW, seru untuk foto & konten.</p></div>
-      <div class="card tilt rv up"><div class="ic">🏕️</div><h3>Reservasi Outbond</h3><p>Outbond untuk sekolah, kantor, dan komunitas.</p></div>
-      <div class="card tilt rv up"><div class="ic">💆</div><h3>Reservasi Massage</h3><p>Pijat panggilan ke rumah, homestay, villa, atau hotel.</p></div>
-      <div class="card tilt rv up"><div class="ic">🚌</div><h3>Reservasi Armada</h3><p>Sewa kendaraan untuk keluarga, bisnis, dan rombongan.</p></div>
+      <button type="button" class="card svc tilt rv up" data-form="resto"><div class="ic">🍽️</div><h3>Reservasi Royal Resto 360°</h3><p>Makan rombongan dengan view 360° Kota Batu, buffet & à la carte.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="makan"><div class="ic">🥘</div><h3>Reservasi Makan Rombongan</h3><p>Setting makan Lantai 1 (free charge) atau Lantai 4, hingga 500 pax.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="belanja"><div class="ic">🛍️</div><h3>Kunjungan Belanja Royal Ole-Ole</h3><p>Belanja oleh-oleh khas Batu, ada fee belanja untuk crew & travel.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="tiket"><div class="ic">🎟️</div><h3>Reservasi Tiket Wisata</h3><p>JTP Group, Museum Angkut, BNS, Selecta, petik apel & lainnya.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="electone"><div class="ic">🎹</div><h3>Reservasi Electone Live</h3><p>1 player + 1 singer + sound system, ±3 jam. Rp1.750.000.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="cubic"><div class="ic">🏨</div><h3>Reservasi Cubic Inn</h3><p>Kamar transit ±6 jam atau inap, kapasitas hingga 14–20 pax/room.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="jeep"><div class="ic">🚙</div><h3>Reservasi Jeep</h3><p>Jeep wisata Batu & Jip Bromo via Tumpang, Malang.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="vw"><div class="ic">🚐</div><h3>Reservasi VW</h3><p>Tur keliling Kota Batu dengan VW, seru untuk foto & konten.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="outbond"><div class="ic">🏕️</div><h3>Reservasi Outbond</h3><p>Outbond untuk sekolah, kantor & komunitas.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="massage"><div class="ic">💆</div><h3>Reservasi Massage</h3><p>Pijat panggilan ke rumah, homestay, villa atau hotel.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="armada"><div class="ic">🚌</div><h3>Reservasi Armada</h3><p>Sewa kendaraan untuk keluarga, bisnis & rombongan.</p><span class="svc-go">Isi Form Reservasi →</span></button>
+      <button type="button" class="card svc tilt rv up" data-form="lainnya"><div class="ic">✨</div><h3>Kebutuhan Lainnya</h3><p>Ada kebutuhan wisata lain? Tulis saja, saya bantu carikan.</p><span class="svc-go">Isi Form Reservasi →</span></button>
     </div>
   </div>
 </section>
@@ -556,7 +634,7 @@ section{overflow-x:hidden;overflow-x:clip}
       <h2 class="title">Makan Enak dengan Panorama Kota Batu</h2>
       <p class="lead">Royal Resto 360° menyajikan masakan Indonesia dan Asia dengan pemandangan Kota Batu yang terbuka ke segala arah. Tempat yang pas untuk makan keluarga, rombongan wisata, hingga merayakan momen spesial.</p>
       <div class="menu-box">
-        <div><small>Menu Buffet / Prasmanan</small><b>mulai Rp35.000<span>/pax</span></b><em>Min. 25 pax · pesan H-3 · DP 50%</em></div>
+        <div><small>Menu Buffet / Prasmanan</small><b>mulai Rp35.000<span>/pax</span></b><em>Min. 25 pax · pesan maks. H-1 · DP 50%</em></div>
         <div><small>Menu À La Carte</small><b>mulai Rp5.000</b><em>Pesan langsung di resto</em></div>
       </div>
       <ul class="feat">
@@ -565,12 +643,12 @@ section{overflow-x:hidden;overflow-x:clip}
         <li>Ruang lantai 4 kapasitas 450 pax</li>
         <li>Lift tersedia (charge lantai 4 Rp50.000/bus)</li>
         <li>Masakan Indonesia & Asia</li>
-        <li>Bisa reservasi meja</li>
+        <li>Di bawah 25 pax: setting family style</li>
         <li>Cocok untuk perayaan & acara</li>
         <li>Wi-Fi gratis</li>
         <li>Parkir luas</li>
       </ul>
-      <a class="btn btn-red" href="#reservasi">📝 Reservasi Meja</a>
+      <button type="button" class="btn btn-red" data-form="resto">📝 Isi Form Reservasi Resto 360°</button>
     </div>
   </div>
 </section>
@@ -607,18 +685,18 @@ section{overflow-x:hidden;overflow-x:clip}
       <p class="lead">Selain makan dan belanja oleh-oleh, saya siap membantu tiket wisata, sewa kendaraan, hingga pijat panggilan untuk perorangan maupun rombongan.</p>
     </div>
     <div class="grid g3 tk-grid">
-      <div class="tk tilt rv up"><div class="tk-ic">🎢</div><h3>Tiket Jatim Park 1</h3><p>Superman Coaster, Waterboom, Museum Tubuh, Galeri Etnik & Science Center.</p><div class="tk-foot"><div class="tk-price"><b>mulai Rp40.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Tiket Jatim Park 1.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🦁</div><h3>Tiket Jatim Park 2</h3><p>Batu Secret Zoo, Museum Satwa, River Adventure & Sweet Memories Selfie.</p><div class="tk-foot"><div class="tk-price"><b>Tanya harga</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Tiket Jatim Park 2.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🚗</div><h3>Museum Angkut</h3><p>Museum transportasi ikonik Kota Batu. Info jumlah peserta & tanggal trip.</p><div class="tk-foot"><div class="tk-price"><s>Rp110.000</s><b>Rp105.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Museum Angkut.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🌃</div><h3>Batu Night Spectacular</h3><p>Reguler Rp45.000 (weekday) / Rp65.000 (weekend). Terusan Rp115.000 / Rp125.000, free semua wahana. Buka 15.00–23.00 (weekend s/d 24.00).</p><div class="tk-foot"><div class="tk-price"><b>mulai Rp45.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Batu Night Spectacular.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🌷</div><h3>Selecta Batu</h3><p>Tiket spesial perorangan & rombongan. Reguler Rp45.000, terusan Rp75.000.</p><div class="tk-foot"><div class="tk-price"><b>mulai Rp45.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Selecta Batu.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🌊</div><h3>Malang Night Paradise & Hawai Waterpark</h3><p>Buka setiap hari 17.45–23.00.</p><div class="tk-foot"><div class="tk-price"><b>Rp75.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Malang Night Paradise & Hawai Waterpark.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🌸</div><h3>Batu Love Garden (BALOGA)</h3><p>Taman bunga warna-warni, spot foto & wahana keluarga di Bumiaji.</p><div class="tk-foot"><div class="tk-price"><s>Rp90.000</s><b>Rp50.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Batu Love Garden (BALOGA).">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🎡</div><h3>Batu Ekonomis Park (BEP)</h3><p>Dulu bernama Predator Fun Park.</p><div class="tk-foot"><div class="tk-price"><b>Rp50.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Batu Ekonomis Park (BEP).">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🍎</div><h3>Petik Apel Batu</h3><p>Petik apel, strawberry, jambu, melon & buah lainnya.</p><div class="tk-foot"><div class="tk-price"><s>Rp30.000</s><b>Rp20.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Petik Apel Batu.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🌋</div><h3>Jip Bromo</h3><p>Jip Bromo via Tumpang, Malang.</p><div class="tk-foot"><div class="tk-price"><s>Rp1.750.000</s><b>Rp1.500.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Jip Bromo.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">🚐</div><h3>Sewa Kendaraan</h3><p>Untuk wisata, keluarga, bisnis & rombongan. Berbagai pilihan kendaraan.</p><div class="tk-foot"><div class="tk-price"><s>Rp910.000</s><b>mulai Rp700.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Sewa Kendaraan.">Pesan</a></div></div>
-      <div class="tk tilt rv up"><div class="tk-ic">💆</div><h3>Pijat Panggilan</h3><p>Bisa dipanggil ke rumah, homestay, villa atau hotel.</p><div class="tk-foot"><div class="tk-price"><s>Rp200.000</s><b>Rp150.000</b></div><a class="tk-btn" data-wa="Halo Mas Udyn, saya mau pesan / tanya Pijat Panggilan.">Pesan</a></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🎢</div><h3>Tiket Jatim Park 1</h3><p>Superman Coaster, Waterboom, Museum Tubuh, Galeri Etnik & Science Center.</p><div class="tk-foot"><div class="tk-price"><b>mulai Rp40.000</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Tiket Jatim Park 1">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🦁</div><h3>Tiket Jatim Park 2</h3><p>Batu Secret Zoo, Museum Satwa, River Adventure & Sweet Memories Selfie.</p><div class="tk-foot"><div class="tk-price"><b>Tanya harga</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Tiket Jatim Park 2">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🚗</div><h3>Museum Angkut</h3><p>Museum transportasi ikonik Kota Batu. Info jumlah peserta & tanggal trip.</p><div class="tk-foot"><div class="tk-price"><s>Rp110.000</s><b>Rp105.000</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Museum Angkut">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🌃</div><h3>Batu Night Spectacular</h3><p>Reguler Rp45.000 (weekday) / Rp65.000 (weekend). Terusan Rp115.000 / Rp125.000, free semua wahana. Buka 15.00–23.00 (weekend s/d 24.00).</p><div class="tk-foot"><div class="tk-price"><b>mulai Rp45.000</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Batu Night Spectacular">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🌷</div><h3>Selecta Batu</h3><p>Tiket spesial perorangan & rombongan. Reguler Rp45.000, terusan Rp75.000.</p><div class="tk-foot"><div class="tk-price"><b>mulai Rp45.000</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Selecta Batu">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🌊</div><h3>Malang Night Paradise & Hawai Waterpark</h3><p>Buka setiap hari 17.45–23.00.</p><div class="tk-foot"><div class="tk-price"><b>Rp75.000</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Malang Night Paradise & Hawai Waterpark">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🌸</div><h3>Batu Love Garden (BALOGA)</h3><p>Taman bunga warna-warni, spot foto & wahana keluarga di Bumiaji.</p><div class="tk-foot"><div class="tk-price"><s>Rp90.000</s><b>Rp50.000</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Batu Love Garden (BALOGA)">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🎡</div><h3>Batu Ekonomis Park (BEP)</h3><p>Dulu bernama Predator Fun Park.</p><div class="tk-foot"><div class="tk-price"><b>Rp50.000</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Batu Ekonomis Park (BEP)">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🍎</div><h3>Petik Apel Batu</h3><p>Petik apel, strawberry, jambu, melon & buah lainnya.</p><div class="tk-foot"><div class="tk-price"><s>Rp30.000</s><b>Rp20.000</b></div><button type="button" class="tk-btn" data-form="tiket" data-pre="Petik Apel Batu">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🌋</div><h3>Jip Bromo</h3><p>Jip Bromo via Tumpang, Malang.</p><div class="tk-foot"><div class="tk-price"><s>Rp1.750.000</s><b>Rp1.500.000</b></div><button type="button" class="tk-btn" data-form="jeep" data-pre="Jip Bromo via Tumpang">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">🚐</div><h3>Sewa Kendaraan</h3><p>Untuk wisata, keluarga, bisnis & rombongan. Berbagai pilihan kendaraan.</p><div class="tk-foot"><div class="tk-price"><s>Rp910.000</s><b>mulai Rp700.000</b></div><button type="button" class="tk-btn" data-form="armada">Pesan</button></div></div>
+      <div class="tk tilt rv up"><div class="tk-ic">💆</div><h3>Pijat Panggilan</h3><p>Bisa dipanggil ke rumah, homestay, villa atau hotel.</p><div class="tk-foot"><div class="tk-price"><s>Rp200.000</s><b>Rp150.000</b></div><button type="button" class="tk-btn" data-form="massage">Pesan</button></div></div>
     </div>
     <p class="note rv up">🔔 <b>High Season 2026–2027:</b> semua harga berlaku harga weekend. Harga dapat berubah sewaktu-waktu, mohon konfirmasi via WhatsApp sebelum pemesanan.</p>
   </div>
@@ -634,12 +712,64 @@ section{overflow-x:hidden;overflow-x:clip}
       <ul class="tr-list">
         <li><b>Kapasitas besar</b> setting makan hingga 500 pax, lantai 1 (free charge) & lantai 4</li>
         <li><b>Parkir bus luas</b> tepat di depan gedung, depan Jatim Park 3</li>
-        <li><b>Buffet mulai Rp35.000/pax</b> (min. 25 pax, pesan H-3, DP 50%)</li>
+        <li><b>Buffet mulai Rp35.000/pax</b> (min. 25 pax, pesan maks. H-1, DP 50%)</li>
         <li><b>Satu kontak</b> untuk tiket JTP Group, wisata Batu, Jeep, VW, outbond & armada</li>
       </ul>
       <a class="btn btn-red" data-wa="Halo Mas Udyn, saya dari biro travel. Mohon penawaran untuk rombongan:&#10;Nama biro: &#10;Tanggal: &#10;Jumlah pax: &#10;Kebutuhan: ">🤝 Minta Penawaran Rombongan</a>
     </div>
     <div class="rv right tr-photo"><div class="tr-badge"><b>500</b><span>pax kapasitas<br>setting makan</span></div><img src="img/hall-besar.jpg" alt="Hall makan rombongan Royal Resto 360°" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- AGENT -->
+<section id="agent" class="agent">
+  <div class="wrap">
+    <div class="head center rv up">
+      <span class="eyebrow">Info Agent</span>
+      <h2 class="title">Rate Agent & <em>Fee Belanja</em></h2>
+      <p class="lead">Informasi khusus rekan biro travel, EO, tour leader, driver dan crew bus.</p>
+    </div>
+    <div class="grid g3 ag-grid">
+      <div class="ag rv up">
+        <div class="ag-top"><span>🏨</span><div><small>Rate Agent Room</small><h3>Cubic Inn</h3></div></div>
+        <div class="ag-price"><div><b>Rp450.000</b><span>/room/6 jam</span></div><div><b>Rp800.000</b><span>/room/day</span></div></div>
+        <ul><li>Room only, durasi ±6 jam (transit)</li><li>Bantal 14 pcs & selimut 14 pcs</li><li>1 kamar mandi air hangat</li><li>Kapasitas 14 pax dewasa / 20 pax siswa</li></ul>
+        <button type="button" class="btn btn-red" data-form="cubic">📝 Form Reservasi Cubic Inn</button>
+      </div>
+      <div class="ag rv up">
+        <div class="ag-top"><span>🎹</span><div><small>Rate Agent</small><h3>Electone Live</h3></div></div>
+        <div class="ag-price"><div><b>Rp1.750.000</b><span>/paket ±3 jam</span></div></div>
+        <ul><li>1 player + 1 singer</li><li>Sound system</li><li>Kebutuhan listrik (electrical)</li><li>Siap tampil di berbagai venue acara</li></ul>
+        <p class="ag-q">Karena setiap momen spesial butuh sentuhan musik yang tepat, kami hadir untuk menghidupkan suasana!</p>
+        <button type="button" class="btn btn-red" data-form="electone">📝 Form Reservasi Electone</button>
+      </div>
+      <div class="ag rv up">
+        <div class="ag-top"><span>🛍️</span><div><small>Ketentuan</small><h3>Fee Belanja Royal Ole-Ole</h3></div></div>
+        <div class="fee"><div><b>15%</b><span>Oleh-oleh, snack & makanan</span></div><div><b>10%</b><span>Kaos, pakaian, daster, batik, dll</span></div><div><b>5%</b><span>Handycraft, mainan, boneka, minuman, souvenir, sari apel, buah apel, dll</span></div></div>
+        <p class="ag-sub">Total fee dibagi 2 amplop:</p>
+        <ul><li><b>50%</b> untuk Driver / Crew Bus</li><li><b>50%</b> untuk Biro / Travel Agent / Tour Leader / Guide</li></ul>
+        <button type="button" class="btn btn-red" data-form="belanja">📝 Form Kunjungan Belanja</button>
+      </div>
+    </div>
+    <div class="ket rv up">
+      <div class="ket-l">
+        <h3>📌 Catatan Penting</h3>
+        <ul>
+          <li>Pemesanan paling lambat <b>H-1</b></li>
+          <li>DP minimal <b>50%</b> sebagai tanda jadi</li>
+          <li><b>Pelunasan</b> sebelum atau saat selesai makan / masuk wahana wisata</li>
+          <li>Set up buffet minimal order 25 pax, di bawah 25 pax setting family style</li>
+          <li>Lauk utama diambilkan, lainnya ambil sendiri secukupnya</li>
+          <li>Konfirmasi perubahan menu, paket, harga, jumlah & waktu <b>maksimal H-1</b></li>
+          <li>Pembatalan kurang dari H-3 sebelum acara akan dibicarakan dengan baik antara kedua belah pihak</li>
+        </ul>
+      </div>
+      <div class="ket-r">
+        <h3>💳 Informasi Pembayaran</h3>
+        <div class="bank"><small>Bank BCA</small><b id="rek">3310951519</b><span>a.n. Ahmad Choirudin Chanani</span><button type="button" class="copy" id="copyRek">Salin No. Rekening</button></div>
+        <p>📥 Mohon kirim bukti transfer ke WhatsApp saya agar dana dapat dicek.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -649,55 +779,30 @@ section{overflow-x:hidden;overflow-x:clip}
     <div class="rv left">
       <span class="eyebrow">Form Reservasi</span>
       <h2 class="title">Reservasi Mudah, <em>Langsung via WhatsApp</em></h2>
-      <p class="lead" style="margin-bottom:36px">Isi form reservasi, lalu data Anda otomatis terkirim ke WhatsApp Udyn Ahmad untuk dikonfirmasi.</p>
+      <p class="lead" style="margin-bottom:36px">Pilih layanan, isi form, lalu pesan reservasi otomatis tersusun sesuai format dan terkirim ke WhatsApp saya.</p>
       <div class="steps">
-        <div class="step"><h3>Isi form reservasi</h3><p>Pilih jenis reservasi, tanggal, jam, dan jumlah orang.</p></div>
-        <div class="step"><h3>Kirim ke WhatsApp</h3><p>Pesan reservasi otomatis tersusun rapi di WhatsApp Anda.</p></div>
-        <div class="step"><h3>Terima konfirmasi</h3><p>Saya akan mengonfirmasi ketersediaan tempat dan detail reservasi.</p></div>
-        <div class="step"><h3>Datang & nikmati</h3><p>Tinggal datang sesuai jadwal, semuanya sudah disiapkan.</p></div>
+        <div class="step"><h3>Pilih layanan</h3><p>Resto 360°, makan rombongan, tiket, electone, Cubic Inn, dan lainnya.</p></div>
+        <div class="step"><h3>Isi form</h3><p>Urutan isian sama di semua form: pemesan, travel, rombongan, tanggal, waktu, peserta, crew.</p></div>
+        <div class="step"><h3>Kirim ke WhatsApp</h3><p>Pesan reservasi otomatis tersusun rapi sesuai format.</p></div>
+        <div class="step"><h3>Terima konfirmasi</h3><p>Saya konfirmasi ketersediaan, harga dan detail reservasi.</p></div>
       </div>
     </div>
-    <form id="formReservasi" class="rv right">
+    <div class="form-card rv right">
       <h3>Form Reservasi</h3>
-      <p>Kolom bertanda * wajib diisi.</p>
-      <label for="jenis">Jenis reservasi *</label>
-      <select id="jenis" required>
-        <option>Makan di Royal Resto 360°</option>
-        <option>Rombongan: makan + belanja oleh-oleh</option>
-        <option>Kunjungan belanja Royal Ole-Ole</option>
-        <option>Electone</option>
-        <option>Tiket wisata (JTP, BNS, Museum Angkut, dll)</option>
-        <option>Jeep / Jip Bromo</option>
-        <option>VW tour</option>
-        <option>Outbond</option>
-        <option>Massage / pijat panggilan</option>
-        <option>Armada / sewa kendaraan</option>
-        <option>Kerja sama biro travel</option>
-      </select>
-      <label for="nama">Nama lengkap *</label>
-      <input id="nama" required placeholder="Nama Anda">
-      <div class="row2">
-        <div><label for="hp">No. WhatsApp *</label><input id="hp" type="tel" required placeholder="08xxxxxxxxxx"></div>
-        <div><label for="inst">Instansi / Biro Travel</label><input id="inst" placeholder="Opsional"></div>
-      </div>
-      <div class="row2">
-        <div><label for="tgl">Tanggal *</label><input id="tgl" type="date" required></div>
-        <div><label for="jam">Jam kedatangan *</label><input id="jam" type="time" required></div>
-      </div>
-      <div class="row2">
-        <div><label for="jml">Jumlah orang *</label><input id="jml" type="number" min="1" required placeholder="cth. 20"></div>
-        <div><label for="kend">Kendaraan</label>
-          <select id="kend"><option>Mobil pribadi</option><option>Elf / Hiace</option><option>Bus</option><option>Lainnya</option></select></div>
-      </div>
-      <label for="cat">Catatan / permintaan khusus</label>
-      <textarea id="cat" rows="3" placeholder="cth. jumlah bus, kebutuhan acara, permintaan meja"></textarea>
-      <button class="btn btn-wa" type="submit">
-        <svg class="wa-ico" viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
-        Kirim Reservasi via WhatsApp</button>
-      <div class="ok" id="ok">✅ WhatsApp terbuka. Tekan kirim di WhatsApp untuk menyelesaikan reservasi.</div>
-    </form>
+      <p class="fc-sub">Kolom bertanda * wajib diisi.</p>
+      <label for="svcSel">Pilih layanan *</label>
+      <select id="svcSel"><option value="resto">Reservasi Royal Resto 360°</option><option value="makan">Reservasi Makan Rombongan</option><option value="belanja">Kunjungan Belanja Royal Ole-Ole</option><option value="tiket">Reservasi Tiket Wisata</option><option value="electone">Reservasi Electone Live</option><option value="cubic">Reservasi Cubic Inn</option><option value="jeep">Reservasi Jeep</option><option value="vw">Reservasi VW</option><option value="outbond">Reservasi Outbond</option><option value="massage">Reservasi Massage</option><option value="armada">Reservasi Armada</option><option value="lainnya">Kebutuhan Lainnya</option></select>
+      <div id="inlineForm"></div>
+    </div>
   </div>
 </section>
+
+<div class="mdl" id="mdl" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="mdl-box">
+    <div class="mdl-head"><span id="mdlIc"></span><div><small>Form Reservasi</small><h3 id="mdlTitle"></h3></div><button type="button" class="mdl-x" id="mdlX" aria-label="Tutup">✕</button></div>
+    <div class="mdl-body"><div id="mdlInfo"></div><div id="mdlForm"></div></div>
+  </div>
+</div>
 
 <!-- LOKASI -->
 <section id="lokasi" style="padding-top:0">
@@ -765,7 +870,6 @@ const WA='6282233008758';
 const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=waLink(a.dataset.wa);a.target='_blank';a.rel='noopener'});
 document.getElementById('yr').textContent=new Date().getFullYear();
-document.getElementById('tgl').min=new Date().toISOString().split('T')[0];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* preloader */
@@ -835,19 +939,135 @@ lb.addEventListener('click',e=>{if(e.target===lb)lbClose()});
 addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')lbShow(gi-1);if(e.key==='ArrowRight')lbShow(gi+1)});
 let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)lbShow(gi+(d<0?1:-1))});
 
-/* reservation form */
-document.getElementById('formReservasi').addEventListener('submit',e=>{
-  e.preventDefault();
-  const v=id=>document.getElementById(id).value.trim();
-  const tgl=new Date(v('tgl')+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-  const msg=`*RESERVASI VIA UDYN AHMAD*\nRoyal Ole-Ole & Royal Resto 360°\n\n`+
-    `Jenis: ${v('jenis')}\nNama: ${v('nama')}\nNo. WA: ${v('hp')}\n`+
-    (v('inst')?`Instansi/Biro: ${v('inst')}\n`:'')+
-    `Tanggal: ${tgl}\nJam: ${v('jam')}\nJumlah orang: ${v('jml')}\nKendaraan: ${v('kend')}`+
-    (v('cat')?`\nCatatan: ${v('cat')}`:'')+`\n\nMohon konfirmasinya, terima kasih.`;
-  window.open(waLink(msg),'_blank');
-  document.getElementById('ok').classList.add('show');
-});
+/* ===== FORM RESERVASI PER LAYANAN ===== */
+const C1='_Terimakasih pesanannya, semoga perjalanannya lancar, mudah & penuh berkah...Aamiin_ 🤲😇🙏';
+const C2='_Terima kasih atas pesanan dan kepercayaannya. Semoga perjalanan wisatanya menyenangkan dan penuh keberkahan...Aamiin_ 🤲😇🙏';
+const C3='_Sukses selalu untuk acaranya...Aamiin_ 🤲😇🙏';
+const TIKET=['Tiket Jatim Park 1','Tiket Jatim Park 2','Museum Angkut','Batu Night Spectacular','Selecta Batu','Malang Night Paradise & Hawai Waterpark','Batu Love Garden (BALOGA)','Batu Ekonomis Park (BEP)','Petik Apel Batu','Lainnya'];
+const F={
+ pemesan:{l:'Nama Pemesan',t:'text',r:1,ph:'Nama lengkap'},
+ travel:{l:'Nama Travel Agent / EO',t:'text',ph:'Opsional'},
+ rombongan:{l:'Nama Rombongan',t:'text',r:1,ph:'cth. SMPN 1 Surabaya'},
+ tgl:{l:'Hari / Tanggal',t:'date',r:1,h:1},
+ jam:{l:'Waktu',t:'time',r:1,h:1},
+ peserta:{l:'Jumlah Peserta (pax)',t:'number',r:1,h:1,ph:'cth. 50'},
+ crew:{l:'Jumlah Crew/TL (pax)',t:'number',h:1,v:'3'},
+ harga:{l:'Harga (jika sudah ada kesepakatan)',t:'text',ph:'cth. 35.000/pax'},
+ bayar:{l:'Pembayaran',t:'select',o:['Transfer','Tunai'],h:1},
+ catatan:{l:'Catatan',t:'textarea',ph:'Permintaan khusus, dll'},
+ armada:{l:'Armada',t:'text',ph:'cth. 2 Bus PO Sumber Alam'},
+ event:{l:'Event',t:'select',o:['Makan Siang','Makan Malam','Makan Pagi','Coffee Break','Gathering / Acara']},
+ tempat360:{l:'Tempat',t:'select',o:['Royal Resto 360° Lantai 4','Area Makan Lantai 1 (depan Royal Ole-Ole)']},
+ lantai:{l:'Tempat',t:'select',o:['Lantai 1','Lantai 4'],h:1},
+ menu:{l:'Menu',t:'select',o:['Paket Buffet / Prasmanan (min. 25 pax)','Family Style (di bawah 25 pax)','À La Carte']},
+ jenis:{l:'Jenis Tiket',t:'select',o:TIKET},
+ pic:{l:'PIC Rombongan (nama & no. HP)',t:'text'},
+ asal:{l:'Asal Rombongan',t:'text',ph:'cth. Surabaya'},
+ promo:{l:'Promo',t:'text',ph:'Opsional'},
+ tempatAcara:{l:'Tempat Acara',t:'text',ph:'cth. Royal Resto 360° Lantai 4'},
+ catering:{l:'Catering',t:'text',ph:'cth. Royal Resto 360°'},
+ pobus:{l:'PO Bus',t:'text'},
+ durasi:{l:'Durasi',t:'select',o:['Transit (±6 jam)','Inap'],h:1},
+ cin:{l:'Check-In',t:'time',h:1},
+ cout:{l:'Check-Out',t:'text',ph:'cth. 18.00 / besok 10.00',h:1},
+ kamar:{l:'Jumlah Kamar (room)',t:'number',h:1},
+ paket:{l:'Jenis / Paket',t:'text'},
+ lokasi:{l:'Lokasi / Alamat',t:'text'}
+};
+const STD=['pemesan','travel','rombongan','tgl','jam','peserta','crew'];
+const END=['harga','bayar','catatan'];
+const gen=(name,ic,paketPh,extra=[])=>({ic,t:'Reservasi '+name,head:'📝 _*FORM RESERVASI '+name.toUpperCase()+'*_',f:[...STD,'paket',...extra,...END],ph:{paket:paketPh},
+ m:[['Pemesan','pemesan'],['Travel Agent/Eo','travel'],['Rombongan','rombongan'],['Jenis/Paket','paket'],...extra.map(e=>[F[e].l,e]),['Hari/Tanggal','tgl'],['Waktu','jam'],['Peserta','peserta','pax'],['Crew/TL','crew','pax'],['Harga','harga','rp'],['Pembayaran','bayar'],['Catatan','catatan']],c:C2});
+const S={
+ resto:{ic:'🍽️',t:'Reservasi Royal Resto 360°',head:'📝 _*FORM RESERVASI RESTO 360°*_',f:[...STD,'armada','event','tempat360','menu',...END],lab:{crew:'Jumlah Crew/TL (Free)'},
+  info:'Buffet mulai <b>Rp35.000/pax</b> (min. 25 pax), à la carte mulai Rp5.000. Pesan maks. H-1, DP 50%.',
+  m:[['Pemesan','pemesan'],['Travel Agent/Eo','travel'],['Rombongan','rombongan'],['Armada','armada'],['Hari/Tgl/Jam','tgljam'],['Event','event'],['Tempat','tempat360'],['Peserta','peserta','pax'],['Crew/TL(Free)','crew','pax'],['Menu','menu'],['Harga','harga','rp'],['Pembayaran','bayar'],['Catatan','catatan']],c:C1},
+ makan:{ic:'🥘',t:'Reservasi Makan Rombongan',head:'📝 _*FORM RESERVASI MAKAN*_',f:[...STD,'armada','event','lantai','menu',...END],lab:{crew:'Jumlah Crew/TL (Free)'},
+  info:'Lantai 1 depan Royal Ole-Ole: <b>free charge</b>, hingga 500 pax. Lantai 4: charge akses lift & kebersihan <b>Rp50.000/bus</b>.',
+  m:[['Pemesan','pemesan'],['Travel Agent/Eo','travel'],['Rombongan','rombongan'],['Armada','armada'],['Hari/Tgl/Jam','tgljam'],['Event','event'],['Tempat','lantai'],['Peserta','peserta','pax'],['Crew/TL(Free)','crew','pax'],['Menu','menu'],['Harga','harga','rp'],['Pembayaran','bayar'],['Catatan','catatan']],c:C1},
+ tiket:{ic:'🎟️',t:'Reservasi Tiket Wisata',head:'📝 _*FORM RESERVASI TIKET*_',f:[...STD,'jenis','pic','asal','armada','promo',...END],lab:{armada:'Nama / Jumlah Armada'},bayarO:['Transfer','Cash'],
+  info:'High Season 2026–2027: semua harga berlaku harga weekend.',
+  m:[['Jenis Tiket','jenis'],['Nama Pemesan','pemesan'],['PIC Rombongan','pic'],['Nama Travel Agent/Eo','travel'],['Nama Rombongan','rombongan'],['Asal Rombongan','asal'],['Nama/Jumlah Armada','armada'],['Hari/Tanggal','tgl'],['Waktu','jam'],['Jumlah Peserta','peserta','pax'],['Jumlah Crew/TL','crew','pax'],['Promo','promo'],['Harga','harga','rp'],['Pembayaran','bayar'],['Catatan','catatan']],c:C2},
+ electone:{ic:'🎹',t:'Reservasi Electone Live',head:'📝 _*FORM RESERVASI ELECTONE*_',f:[...STD,'event','tempatAcara','catering','pobus',...END],
+  info:'Paket <b>Rp1.750.000</b>: 🎹 1 pemain + 🎤 1 penyanyi + 🔊 sound system + ⚡ kelistrikan, ±3 jam.',
+  m:[['Pemesan','pemesan'],['Biro/Travel','travel'],['Rombongan','rombongan'],['Hari/Tanggal','tgl'],['Waktu','jam'],['Jumlah Peserta','peserta','pax'],['Crew/TL','crew','pax'],['Event','event'],['Tempat Acara','tempatAcara'],['Catering','catering'],['PO Bus','pobus'],['Harga','harga','rp'],['Pembayaran','bayar'],['Catatan','catatan']],c:C3,ev:'text'},
+ cubic:{ic:'🏨',t:'Reservasi Cubic Inn',head:'📝 _*FORM RESERVASI CUBIC INN*_',f:[...STD,'armada','durasi','cin','cout','kamar',...END],lab:{jam:'Waktu Kedatangan'},
+  info:'Rate agent: <b>Rp450.000</b>/room/6 jam · <b>Rp800.000</b>/room/day. Kapasitas 14 pax dewasa / 20 pax siswa per room.',
+  m:[['Pemesan','pemesan'],['Travel Agent/Eo','travel'],['Rombongan','rombongan'],['Armada','armada'],['Hari/Tgl','tgl'],['Waktu Kedatangan','jam'],['Durasi','durasi'],['Check-In','cin','time'],['Check-Out','cout'],['Peserta','peserta','pax'],['Crew/TL','crew','pax'],['Kamar','kamar','room'],['Harga','harga','rp'],['Pembayaran','bayar'],['Catatan','catatan']],c:C1},
+ belanja:{ic:'🛍️',t:'Kunjungan Belanja Royal Ole-Ole',head:'📝 _*FORM KUNJUNGAN BELANJA ROYAL OLE-OLE*_',f:[...STD,'armada',...END.filter(x=>x!=='harga'&&x!=='bayar')],
+  info:'Fee belanja: <b>15%</b> oleh-oleh/snack/makanan · <b>10%</b> kaos/pakaian · <b>5%</b> handycraft/souvenir/minuman. Dibagi 50% driver/crew & 50% travel/TL/guide.',
+  m:[['Pemesan','pemesan'],['Travel Agent/Eo','travel'],['Rombongan','rombongan'],['Armada','armada'],['Hari/Tgl/Jam','tgljam'],['Peserta','peserta','pax'],['Crew/TL','crew','pax'],['Catatan','catatan']],c:'🛍️ _Belanja nyaman, kerjasama saling menguntungkan!_'},
+ jeep:gen('Jeep','🚙','cth. Jeep Wisata Batu / Jip Bromo'),
+ vw:gen('VW','🚐','cth. VW Tour Kota Batu'),
+ outbond:gen('Outbond','🏕️','cth. Outbond fun games siswa'),
+ massage:gen('Massage','💆','cth. Full body 90 menit',['lokasi']),
+ armada:gen('Armada','🚌','cth. Hiace / Elf / Bus 50 seat',['lokasi']),
+ lainnya:gen('Lainnya','✨','Tulis kebutuhan Anda')
+};
+const fmtDate=v=>v?new Date(v+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'';
+const fmtTime=v=>v?('± '+v.replace(':','.')+' WIB'):'';
+const today=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().split('T')[0];
+function buildForm(key,box,pre){
+  const sv=S[key];box.innerHTML='';
+  const form=document.createElement('form');form.className='rf';form.noValidate=false;
+  const grid=document.createElement('div');grid.className='rf-grid';form.appendChild(grid);
+  sv.f.forEach(k=>{
+    const d=F[k];const lab=(sv.lab&&sv.lab[k])||d.l;const id='f_'+key+'_'+k+'_'+Math.random().toString(36).slice(2,6);
+    const w=document.createElement('div');w.className='rf-f'+(d.h?' half':'');
+    let el;
+    if(d.t==='select'){el=document.createElement('select');const o=(k==='bayar'&&sv.bayarO)?sv.bayarO:d.o;o.forEach(x=>{const op=document.createElement('option');op.textContent=x;el.appendChild(op)})}
+    else if(d.t==='textarea'){el=document.createElement('textarea');el.rows=3}
+    else{el=document.createElement('input');el.type=d.t;if(d.t==='number')el.min='0';if(d.t==='date')el.min=today}
+    if(k==='event'&&sv.ev==='text'){el=document.createElement('input');el.type='text';el.placeholder='cth. Gathering, ulang tahun'}
+    el.id=id;el.name=k;if(d.r)el.required=true;
+    const ph=(sv.ph&&sv.ph[k])||d.ph;if(ph&&el.tagName!=='SELECT')el.placeholder=ph;
+    if(d.v)el.value=d.v;
+    if(pre&&pre[k]){el.value=pre[k]}
+    const l=document.createElement('label');l.htmlFor=id;l.textContent=lab+(d.r?' *':'');
+    w.appendChild(l);w.appendChild(el);grid.appendChild(w);
+  });
+  const btn=document.createElement('button');btn.type='submit';btn.className='btn btn-wa';btn.innerHTML='Kirim Reservasi via WhatsApp';form.appendChild(btn);
+  const ok=document.createElement('div');ok.className='ok';ok.textContent='✅ WhatsApp terbuka. Tekan kirim di WhatsApp untuk menyelesaikan reservasi.';form.appendChild(ok);
+  form.addEventListener('submit',e=>{
+    e.preventDefault();if(!form.reportValidity())return;
+    const v=k=>{const el=form.elements[k];return el?el.value.trim():''};
+    const val=(k,fm)=>{
+      if(k==='tgljam'){const t=[fmtDate(v('tgl')),v('jam')?v('jam').replace(':','.')+' WIB':''].filter(Boolean).join(' / ');return t}
+      const x=v(k);if(!x)return '';
+      if(k==='tgl')return fmtDate(x);
+      if(k==='jam'||fm==='time')return fmtTime(x);
+      if(fm==='pax')return x+' pax';if(fm==='room')return x+' room';
+      if(fm==='rp')return 'Rp '+x.replace(/^rp\.?\s*/i,'');
+      return x};
+    const lines=sv.m.map(([lb,k,fm])=>'• '+lb+' : '+(val(k,fm)||'-'));
+    const msg=sv.head+'\n'+lines.join('\n')+'\n\n'+sv.c;
+    window.open(waLink(msg),'_blank');ok.classList.add('show');
+  });
+  box.appendChild(form);
+}
+/* modal */
+const mdl=document.getElementById('mdl');
+function openForm(key,pre){
+  const sv=S[key];if(!sv)return;
+  document.getElementById('mdlIc').textContent=sv.ic;document.getElementById('mdlTitle').textContent=sv.t;
+  document.getElementById('mdlInfo').innerHTML=sv.info?'<div class="mdl-info">'+sv.info+'</div>':'';
+  buildForm(key,document.getElementById('mdlForm'),pre);
+  mdl.classList.add('open');mdl.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+  setTimeout(()=>{const f=mdl.querySelector('input,select');if(f&&matchMedia('(hover:hover)').matches)f.focus()},350);
+}
+const closeForm=()=>{mdl.classList.remove('open');mdl.setAttribute('aria-hidden','true');document.body.style.overflow=''};
+document.getElementById('mdlX').onclick=closeForm;
+mdl.addEventListener('click',e=>{if(e.target===mdl)closeForm()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&mdl.classList.contains('open'))closeForm()});
+document.querySelectorAll('[data-form]').forEach(b=>b.addEventListener('click',e=>{
+  e.preventDefault();const k=b.dataset.form;const pre={};
+  if(b.dataset.pre){if(k==='tiket')pre.jenis=b.dataset.pre;else pre.paket=b.dataset.pre}
+  openForm(k,pre)}));
+/* inline form */
+const sel=document.getElementById('svcSel'),inl=document.getElementById('inlineForm');
+const renderInline=()=>buildForm(sel.value,inl);sel.addEventListener('change',renderInline);renderInline();
+/* copy rekening */
+document.getElementById('copyRek').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('3310951519');e.target.textContent='✓ Tersalin'}catch(_){e.target.textContent='3310951519'}setTimeout(()=>e.target.textContent='Salin No. Rekening',2000)});
 </script>
 </body>
 </html>
